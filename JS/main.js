@@ -864,7 +864,7 @@ showPlans();
 function updateCounts() {
   const sidebarBadge = document.getElementById("plans-count");
   if (sidebarBadge) {
-    const totalPlans = plans.length;
+    const totalPlans = plans.length;                                                                                                                                                                                                              
     sidebarBadge.textContent = totalPlans;
 
     if (totalPlans > 0) {
